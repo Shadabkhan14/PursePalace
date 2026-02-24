@@ -1,0 +1,387 @@
+/* contact.css - Luxury Redesign */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --luxury-black: #0a0a0a;
+    --luxury-beige: #f5e6d3;
+    --luxury-gold: #d4af37;
+    --luxury-gold-muted: #b8931b;
+    --luxury-offwhite: #faf9f6;
+    --luxury-text: #2d2d2d;
+    --luxury-text-muted: #666;
+    --luxury-border: #e1e1e1;
+}
+
+body {
+    background-color: var(--luxury-offwhite);
+    color: var(--luxury-text);
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.luxury-heading {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.5px;
+}
+
+p,
+span,
+a,
+label,
+input,
+textarea,
+button {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Hero Section ── */
+.contact-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1511405946472-a37e3b5ccd47?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    /* Luxury Studio/Leather Background */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    animation: fadeInDown 1.2s ease-out;
+}
+
+.contact-hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.contact-hero p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 300;
+    letter-spacing: 1px;
+    color: var(--luxury-beige);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ── Main Contact Grid ── */
+.section-padding {
+    padding: 100px 10%;
+}
+
+.contact-main-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    background: #fff;
+    padding: 60px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.05);
+    margin-top: -100px;
+    position: relative;
+    z-index: 10;
+}
+
+/* ── Contact Form ── */
+.form-group {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 1rem;
+    color: var(--luxury-text);
+    border: none;
+    border-bottom: 1px solid var(--luxury-border);
+    outline: none;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.form-group label {
+    position: absolute;
+    top: 12px;
+    left: 0;
+    font-size: 0.9rem;
+    color: var(--luxury-text-muted);
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus~label,
+.form-group input:not(:placeholder-shown)~label,
+.form-group textarea:focus~label,
+.form-group textarea:not(:placeholder-shown)~label {
+    top: -15px;
+    font-size: 0.75rem;
+    color: var(--luxury-gold);
+    font-weight: 600;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-bottom-color: var(--luxury-gold);
+}
+
+.luxury-btn {
+    display: inline-block;
+    padding: 18px 45px;
+    background: var(--luxury-black);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 1px solid var(--luxury-black);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.luxury-btn:hover {
+    background: transparent;
+    color: var(--luxury-black);
+}
+
+/* ── Contact Info Card ── */
+.info-sidebar h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    margin-bottom: 40px;
+}
+
+.info-item h3 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--luxury-gold);
+    margin-bottom: 10px;
+}
+
+.info-item p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--luxury-text);
+}
+
+.response-promise {
+    margin-top: 50px;
+    padding: 20px;
+    background: var(--luxury-beige);
+    border-left: 3px solid var(--luxury-gold);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* ── Why Contact Us ── */
+.why-section {
+    background: var(--luxury-black);
+    color: #fff;
+    text-align: center;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.why-card i {
+    font-size: 2.2rem;
+    color: var(--luxury-gold);
+    margin-bottom: 20px;
+}
+
+.why-card h4 {
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* ── Map Section ── */
+.map-section {
+    background: var(--luxury-offwhite);
+    padding: 0 10% 80px 10%;
+    /* Matches main section side padding */
+}
+
+.map-container {
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--luxury-border);
+    position: relative;
+    overflow: hidden;
+}
+
+.map-section iframe {
+    display: block;
+    width: 100%;
+}
+
+.map-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    z-index: 5;
+    max-width: 320px;
+    border-top: 3px solid var(--luxury-gold);
+}
+
+/* ── Trust Indicators Redesign ── */
+.trust-bar {
+    padding: 50px 10%;
+    margin-bottom: 100px;
+    background: #fff;
+    border-top: 1px solid var(--luxury-border);
+}
+
+.trust-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.trust-item {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--luxury-offwhite);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.trust-item:hover {
+    border-color: var(--luxury-gold);
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.trust-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--luxury-gold);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+.trust-item:hover::before {
+    transform: scaleX(1);
+}
+
+.trust-item i {
+    font-size: 2.22rem;
+    color: var(--luxury-gold);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.trust-item span {
+    display: block;
+    font-weight: 600;
+    color: var(--luxury-black);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+/* ── Closing ── */
+.closing-section {
+    text-align: center;
+    padding: 50px 10%;
+    margin-bottom: 100px;
+    background: var(--luxury-black);
+    color: #fff;
+    position: relative;
+}
+
+.closing-section h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: 25px;
+    color: var(--luxury-gold);
+}
+
+.closing-section p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+.closing-section::before {
+    content: '"';
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: 8rem;
+    color: rgba(212, 175, 55, 0.1);
+    line-height: 1;
+}
+
+/* ── Animations ── */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .contact-main-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        margin-top: -50px;
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 60px 5%;
+    }
+
+    .contact-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .map-overlay {
+        position: static;
+        max-width: 100%;
+        border-radius: 0;
+    }
+}

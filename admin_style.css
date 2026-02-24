@@ -1,0 +1,124 @@
+:root {
+    --primary: #d4af37;
+    --primary-dark: #b8931b;
+    --secondary: #0a0a0a;
+    --accent: #d4af37;
+    --bg: #faf9f6;
+    --sidebar-bg: #0a0a0a;
+    --card-glass: rgba(255, 255, 255, 0.9);
+    --text-main: #2d2d2d;
+    --text-light: #666;
+    --luxury-gold: #d4af37;
+    --luxury-black: #0a0a0a;
+    --luxury-offwhite: #faf9f6;
+    --luxury-border: #e1e1e1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text-main);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 280px;
+    background: var(--sidebar-bg);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 25px;
+    position: fixed;
+    height: 100vh;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    margin-bottom: 50px;
+    font-size: 1.8rem;
+    text-align: center;
+    color: var(--primary);
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #b2bec3;
+    padding: 14px 20px;
+    margin: 10px 0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    font-weight: 500;
+}
+
+.sidebar a i {
+    font-size: 1.2rem;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: var(--primary);
+    color: var(--secondary);
+    transform: translateX(8px);
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+}
+
+.logout-btn {
+    margin-top: auto;
+    background: rgba(212, 175, 55, 0.05);
+    color: var(--primary);
+    text-align: center;
+    padding: 14px;
+    border: 1px solid var(--primary);
+    cursor: pointer;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.logout-btn:hover {
+    background: var(--primary);
+    color: var(--secondary);
+}
+
+/* Main Content Layout */
+.main {
+    flex: 1;
+    padding: 40px 60px;
+    margin-left: 280px;
+}
+
+@media (max-width: 1200px) {
+    .main {
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 20px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,327 @@
+/* === GLOBAL STYLES === */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: var(--luxury-offwhite);
+  color: var(--luxury-text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+/* === BANNER === */
+.banner {
+  background: linear-gradient(to right, var(--luxury-beige), var(--luxury-offwhite));
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--luxury-black);
+  border-bottom: 1px solid var(--luxury-border);
+}
+
+.banner h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.banner p {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.banner p a {
+  text-decoration: none;
+  color: #444;
+  margin: 0 6px;
+  transition: color 0.3s ease;
+}
+
+.banner p a:hover {
+  color: #000;
+}
+
+/* === SHOP LAYOUT === */
+.shop-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 30px;
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+  z-index: 10;
+}
+
+.sidebar h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--luxury-black);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--luxury-gold);
+  padding-bottom: 6px;
+}
+
+/* === CATEGORY BUTTON FILTERS === */
+.category-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cat-btn {
+  display: block;
+  padding: 10px 12px;
+  background: var(--luxury-beige);
+  border: 1px solid var(--luxury-border);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--luxury-text);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.cat-btn:hover {
+  background: var(--luxury-gold);
+  color: #444;
+  border-color: var(--luxury-gold);
+  transform: translateX(3px);
+}
+
+.cat-btn.active {
+  background: var(--luxury-gold);
+  color: #444;
+  border-color: var(--luxury-gold);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.filter-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.filter-group select {
+  padding: 8px 10px;
+  border: 1px solid var(--luxury-border);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.filter-group select:hover {
+  border-color: var(--luxury-gold);
+}
+
+/* === PRODUCT AREA === */
+.product-area {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .shop-container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 100%;
+    order: 1;
+  }
+
+  .product-area {
+    order: 2;
+  }
+}
+
+/* === FILTERS === */
+.filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  margin: 30px auto;
+  width: fit-content;
+}
+
+.filters label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-right: 5px;
+}
+
+.filters select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fdfdfd;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.filters select:hover {
+  border-color: var(--luxury-gold);
+}
+
+/* === PRODUCT GRID === */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  padding: 20px 10px 60px;
+}
+
+.product-card {
+  background: #fff;
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  padding: 20px 15px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-title,
+.product-card h3 {
+  font-size: 1rem;
+  margin: 12px 0 10px;
+  font-weight: 500;
+  color: #333;
+  height: 2.8rem;
+  /* Enough for 2 lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-price,
+.price {
+  color: var(--luxury-gold);
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+/* === BUTTONS === */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--luxury-black);
+  color: #fff;
+  border: 1px solid var(--luxury-black);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--luxury-black);
+}
+
+/* === PAGINATION === */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0 50px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border: 1px solid var(--luxury-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--luxury-black);
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.pagination button.active {
+  background: var(--luxury-gold);
+  color: #fff;
+  border-color: var(--luxury-gold);
+}
+
+.pagination button:hover {
+  background: var(--luxury-gold);
+  color: #fff;
+  border-color: var(--luxury-gold);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .banner {
+    height: 180px;
+  }
+
+  .banner h1 {
+    font-size: 1.6rem;
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+}

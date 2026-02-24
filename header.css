@@ -1,0 +1,291 @@
+/* ---------- Reset ---------- */
+:root {
+  --luxury-black: #0a0a0a;
+  --luxury-beige: #f5e6d3;
+  --luxury-gold: #d4af37;
+  --luxury-gold-muted: #b8931b;
+  --luxury-offwhite: #faf9f6;
+  --luxury-text: #2d2d2d;
+  --luxury-text-muted: #666;
+  --luxury-border: #e1e1e1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--luxury-offwhite);
+  color: var(--luxury-text);
+}
+
+/* ---------- Top Bar ---------- */
+.top-bar {
+  background: var(--luxury-black);
+  color: var(--luxury-offwhite);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 12px;
+  font-size: clamp(10px, 2vw, 14px);
+  flex-wrap: wrap;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.top-bar h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(18px, 4vw, 32px);
+}
+
+.top-bar .center {
+  flex: 1;
+  font-size: clamp(10px, 2.5vw, 14px);
+  color: white;
+}
+
+.top-bar .right a {
+  text-decoration: none;
+  color: white;
+  margin: 0 5px;
+}
+
+/* ---------- Navbar ---------- */
+nav {
+  width: 100%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 100px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid var(--luxury-border);
+}
+
+/* Logo */
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: bold;
+  color: var(--luxury-black);
+}
+
+.header-logo {
+  object-fit: contain;
+}
+
+/* Menu */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: clamp(14px, 2.5vw, 18px);
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: rgb(129, 111, 77);
+}
+
+/* Right icons */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-icons i {
+  font-size: clamp(16px, 3vw, 20px);
+  cursor: pointer;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.nav-icons i:hover {
+  color: #ff6600;
+}
+
+/* Search */
+.search-box {
+  position: relative;
+  flex: 1;
+  min-width: 150px;
+  max-width: 250px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 6px 28px 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: clamp(12px, 2.5vw, 16px);
+}
+
+.search-box i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+}
+
+/* --- Suggestion Box --- */
+.suggestion-box {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-top: 8px;
+  display: none;
+  z-index: 2000;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid #f9f9f9;
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.suggestion-item:hover {
+  background: #fdf8ff;
+}
+
+.suggestion-item i {
+  font-size: 16px;
+  color: #C8A2CB;
+  width: 20px;
+  text-align: center;
+}
+
+.suggestion-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.no-suggestions {
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* ---------- Responsive ---------- */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  nav {
+    padding: 10px 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
+
+/* Mobiles & iPhone 12/14 Pro Max (≤768px) */
+@media (max-width: 768px) {
+  nav {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    padding: 15px;
+    border-top: 1px solid #ddd;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .search-box {
+    order: 3;
+    margin-top: 10px;
+    max-width: 100%;
+  }
+
+  .nav-icons {
+    order: 2;
+    width: 100%;
+    justify-content: center;
+    margin-top: -40px;
+  }
+}
+
+/* Small phones (≤430px e.g. iPhone 14 Pro Max, iPhone 12 Pro portrait) */
+@media (max-width: 430px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav-icons {
+    gap: 8px;
+  }
+
+  .search-box input {
+    font-size: 14px;
+  }
+}
+
+/* Extra small (≤375px e.g. iPhone SE) */
+@media (max-width: 375px) {
+  .top-bar {
+    flex-direction: column;
+    font-size: 12px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  .nav-icons {
+    justify-content: flex-start;
+  }
+}

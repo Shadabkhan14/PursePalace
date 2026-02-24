@@ -1,0 +1,5 @@
+Email: admin@pursepalace.com
+Password: admin123
+
+admin@gmail.com
+admin123

@@ -1,0 +1,347 @@
+/* about.css - Luxury Redesign */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --luxury-black: #0a0a0a;
+    --luxury-beige: #f5e6d3;
+    --luxury-gold: #d4af37;
+    --luxury-gold-muted: #b8931b;
+    --luxury-offwhite: #faf9f6;
+    --luxury-text: #2d2d2d;
+    --luxury-text-muted: #666;
+}
+
+body {
+    background-color: var(--luxury-offwhite);
+    color: var(--luxury-text);
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.luxury-heading {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.5px;
+}
+
+p,
+span,
+a,
+.luxury-body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Hero Section ── */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    /* Luxury Leather Placeholder */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+    animation: fadeInDown 1.2s ease-out;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero p {
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    font-weight: 300;
+    letter-spacing: 2px;
+    color: var(--luxury-beige);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ── Our Story ── */
+.section-padding {
+    padding: 80px 10%;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.story-content h2 {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    position: relative;
+    display: inline-block;
+}
+
+.story-content h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: var(--luxury-gold);
+}
+
+.story-content p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: var(--luxury-text-muted);
+}
+
+.story-image {
+    position: relative;
+    box-shadow: 20px 20px 0 var(--luxury-beige);
+}
+
+.story-image img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.story-image:hover img {
+    transform: scale(1.02);
+}
+
+/* ── Mission & Vision ── */
+.mission-vision {
+    background: var(--luxury-black);
+    color: #fff;
+    text-align: center;
+}
+
+.mission-vision h2 {
+    color: var(--luxury-gold);
+    margin-bottom: 40px;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.mission-box {
+    padding: 40px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    transition: all 0.3s ease;
+}
+
+.mission-box:hover {
+    border-color: var(--luxury-gold);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.mission-box i {
+    font-size: 2.5rem;
+    color: var(--luxury-gold);
+    margin-bottom: 20px;
+}
+
+/* ── Differentiation ── */
+.diff-section {
+    background: #fff;
+}
+
+.diff-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.diff-card {
+    text-align: center;
+    padding: 30px;
+    transition: transform 0.3s ease;
+}
+
+.diff-card:hover {
+    transform: translateY(-10px);
+}
+
+.diff-card i {
+    font-size: 2rem;
+    color: var(--luxury-gold);
+    margin-bottom: 15px;
+}
+
+.diff-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* ── Craftsmanship ── */
+.craft-section {
+    background: var(--luxury-beige);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+.craft-text {
+    flex: 1;
+    min-width: 300px;
+    padding: 80px 8%;
+}
+
+.craft-image {
+    flex: 1;
+    min-width: 300px;
+    height: 600px;
+    background: url('https://images.unsplash.com/photo-1590874103328-eac38a683ce7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+    /* Leather Crafting Placeholder */
+    background-size: cover;
+    background-position: center;
+}
+
+/* ── Trust Indicators Redesign ── */
+.trust-bar {
+    padding: 80px 10%;
+    background: var(--luxury-black);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.trust-bar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/leather.png');
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.trust-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.trust-item {
+    text-align: center;
+    padding: 20px;
+    border-right: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.trust-item:last-child {
+    border-right: none;
+}
+
+.trust-item i {
+    font-size: 2rem;
+    color: var(--luxury-gold);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.trust-item span {
+    display: block;
+    font-size: 2.8rem;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--luxury-gold);
+    margin-bottom: 5px;
+    line-height: 1;
+}
+
+.trust-item p {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--luxury-offwhite);
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .trust-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding-bottom: 40px;
+    }
+
+    .trust-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+}
+
+/* ── CTA ── */
+.cta-section {
+    text-align: center;
+    background: linear-gradient(rgba(245, 230, 211, 0.9), rgba(245, 230, 211, 0.9)), url('https://www.transparenttextures.com/patterns/leather.png');
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background: var(--luxury-black);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--luxury-black);
+}
+
+.cta-btn:hover {
+    background: transparent;
+    color: var(--luxury-black);
+}
+
+/* ── Animations ── */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+
+    .story-grid,
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .story-image {
+        box-shadow: 10px 10px 0 var(--luxury-beige);
+    }
+}
